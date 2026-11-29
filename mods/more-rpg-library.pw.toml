@@ -1,13 +1,13 @@
 name = "More RPG Library"
-filename = "mrpg-lib-neoforge-2.8.1+1.21.1.jar"
+filename = "mrpg-lib-neoforge-2.8.4+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Wkc3lwHo/versions/Td3qABfI/mrpg-lib-neoforge-2.8.1%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/Wkc3lwHo/versions/xKCPgUwd/mrpg-lib-neoforge-2.8.4%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "61b17dd057f0150784d63a8660be4afb30cf563ea462bf8e8635a77825254a15f607319cb9e18d521d80d3b661ab0c52fbbdb790ed254a9e35c0dc24f05d3183"
+hash = "96763be454104adb3f18824842ed7a5e8add2fabbb60888f50889f379c5eed1f1627574f1a07d426345b1fb7f213d8bae2ce44cec95f0b31b3b02f0f0e17d779"
 
 [update]
 [update.modrinth]
 mod-id = "Wkc3lwHo"
-version = "Td3qABfI"
+version = "xKCPgUwd"

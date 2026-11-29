@@ -1,13 +1,13 @@
 name = "Cybernetics: Vanity"
-filename = "cyberneticsvanity-0.5.2b-neoforge-1.21.1.jar"
+filename = "cyberneticsvanity-0.5.3-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/sjyVAFFU/versions/qyAnYuWn/cyberneticsvanity-0.5.2b-neoforge-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/sjyVAFFU/versions/a6klxFvt/cyberneticsvanity-0.5.3-neoforge-1.21.1.jar"
 hash-format = "sha512"
-hash = "7e9edc6342bef4889270996db91c0c8be156a0868f063b42ecba198ff61ed5291547ebc3eea206d6f2cc5168703be00e99cb053ee829f9e332d7f94f45ea9c79"
+hash = "e9b734df0c77199439532366e64081252c389bb431b4857e8eac8b0cb7ffd5d735ea8b6994516190e0111330d50b9148068650ebbe455343b3404951bd97f7d3"
 
 [update]
 [update.modrinth]
 mod-id = "sjyVAFFU"
-version = "qyAnYuWn"
+version = "a6klxFvt"

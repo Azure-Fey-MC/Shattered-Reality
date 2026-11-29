@@ -1,13 +1,13 @@
 name = "NeoSync"
-filename = "NeoSync-1.21.1-1.7.5.jar"
+filename = "NeoSync-1.21.1-1.7.8.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/QJvmrm6D/versions/ECPTnHRT/NeoSync-1.21.1-1.7.5.jar"
+url = "https://cdn.modrinth.com/data/QJvmrm6D/versions/SFYQclMW/NeoSync-1.21.1-1.7.8.jar"
 hash-format = "sha512"
-hash = "b1eff2df8cccd40574e341a8dffaaf9de17a3eb51eddd169cf0cf4ea0e5d258259c794a8e609b13f058e966f3929a6bebaff5456171dc4608693ff6c8cc85bbb"
+hash = "25c113e3b2c14b551d58bf793c10a573647c2f113cc5cac5a7504626af2dac12dc92a4a1ce968297dbfdbe0ecb376478a792746b3493f0089e24250f290d9c2e"
 
 [update]
 [update.modrinth]
 mod-id = "QJvmrm6D"
-version = "ECPTnHRT"
+version = "SFYQclMW"

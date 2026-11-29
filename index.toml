@@ -34,7 +34,7 @@ metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "187eafde5974beee1263538b462b7b8fe2fc8948c5d413980d9796d55928580b"
+hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
 
 [[files]]
@@ -54,12 +54,17 @@ metafile = true
 
 [[files]]
 file = "mods/attributes.pw.toml"
-hash = "11ab8a365c5bed4941664f25b31f51ee4db08885c49a0fce64cba5aa5555e2cc"
+hash = "acebd1b64e0dd1a2dbd112629cc6df124d11ea902a1bf9bfa7ee4a7f864428f2"
 metafile = true
 
 [[files]]
 file = "mods/backpacked.pw.toml"
 hash = "e0a479fef621fd91d0a022358046eb6af947fd5d4191b1286504f6b958605686"
+metafile = true
+
+[[files]]
+file = "mods/baguettelib.pw.toml"
+hash = "b4ab41ad61b509a23ad7ca593475bf0ba88847c2139aed3027c24ef19d8387da"
 metafile = true
 
 [[files]]
@@ -99,7 +104,7 @@ metafile = true
 
 [[files]]
 file = "mods/chalk-mod.pw.toml"
-hash = "1d15653f184f09a0baeb343bd722e305aae882b64728cc5ede2e5be08fcebc20"
+hash = "22cd04474139e8f968068be7e9b3f02d2ce1a56b9d701fb309c069ed617723cc"
 metafile = true
 
 [[files]]
@@ -128,8 +133,13 @@ hash = "a38d72ca403e9064338be6e0cf69532768b0c1aba8f88703a8ce74c2734da522"
 metafile = true
 
 [[files]]
-file = "mods/cosmetic-armor-reworked.pw.toml"
-hash = "b65ee01fec17228645121952de6dec75053b0b4c59a8c8036d6fa7829819f3f9"
+file = "mods/corpse-x-curios-api-compat.pw.toml"
+hash = "d983ad2dbac81cd4044e532cdb344397bb67bf021d315d8eec68b59f46eb4ec3"
+metafile = true
+
+[[files]]
+file = "mods/corpse.pw.toml"
+hash = "50f0fe22bec82ed6336a259931394271a1ebb71bb77e682ee233d96134305ccd"
 metafile = true
 
 [[files]]
@@ -144,12 +154,12 @@ metafile = true
 
 [[files]]
 file = "mods/createcybernetics.pw.toml"
-hash = "ea22f21ad5ee098da9638567ca8e971f34bda0bbb3ec41062e362a43dda5a3b8"
+hash = "9a309bf24fc1aa4a85d9d50026b5fd2391b195a73cdc0be881a05d245ebbea3c"
 metafile = true
 
 [[files]]
 file = "mods/curios.pw.toml"
-hash = "36debf7653e95a855b4fedacc19027cf2e01960fc0b6d55ef2ffbffbcb455690"
+hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
 
 [[files]]
@@ -159,12 +169,12 @@ metafile = true
 
 [[files]]
 file = "mods/cybernetics-vanity.pw.toml"
-hash = "0d67a284c1a42df2487126cc1816d141582f188bfc45964e0bbecda96e356004"
+hash = "1ce5437d5dce674ec439e3196dff822b7fad4f3479d998e4c26cd6ab772abfc4"
 metafile = true
 
 [[files]]
 file = "mods/cyberpunk2077-mod.pw.toml"
-hash = "c46fac2d95e7cb896821e7470b1aef1aacae64df9a2f0bb061c2f0ba2034f65c"
+hash = "46bef8822ae2ac0207382f14d02d3e797580e9dfd98cfb0b1cb77ed5bffacb2c"
 metafile = true
 
 [[files]]
@@ -209,7 +219,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "35779b39ddc06059ec483b33de2ecfdc3adb95c0a49e69b6701fb0024827e2f5"
+hash = "90c779c96cbee752edc819258caaa6912d8decaff4befc66a0ec170b24a3fdd1"
 metafile = true
 
 [[files]]
@@ -224,7 +234,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-melodies.pw.toml"
-hash = "f0e96c5a88c528039d57ba9dccf734050d9dceefc6d8d1c239d500412e3aa35f"
+hash = "39cd237dbf3da57a49ca7fd0db1a5a4ed65179e8a1c242677059fcdc721fa3db"
 metafile = true
 
 [[files]]
@@ -234,7 +244,7 @@ metafile = true
 
 [[files]]
 file = "mods/irons-lib.pw.toml"
-hash = "8941da7290825037921249274369a39440567f667df2eead412cf54423168f7e"
+hash = "7b2a2b43fe954008be6c638acb6c10586af817fa56b124b407dc23563b9675c1"
 metafile = true
 
 [[files]]
@@ -244,7 +254,7 @@ metafile = true
 
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
-hash = "4623bbc102dd3b7648a96569a1ab49b868774d46355b305ac40c4c79ad1c74e2"
+hash = "d4eb15bbb7ad77b86a1f7c63cf260dd8419892626b8a8eb3055b5373f0569ec6"
 metafile = true
 
 [[files]]
@@ -254,7 +264,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "b0c37ca9826781a6bf1373ae02a141b4202037515eb071ec2327410771de6ea5"
+hash = "d3f5e9421487ae962c3080da9d0023600f4fcfc0dfeb7279087cb2208a5f5579"
 metafile = true
 
 [[files]]
@@ -264,7 +274,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
-hash = "712a69b3569a8055979de6eea262068535fe182dffb3833e53e5833e9cbf9766"
+hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
 
 [[files]]
@@ -289,7 +299,7 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "e3ad7e057b7489bd450dda5ab479b49a5c6915e03f7ea0481d8b2f1808db96f9"
+hash = "f1fecbcbee6806a14efb3bd38ccf10166b48004967fbe72b6c31224e5e9fc5ea"
 metafile = true
 
 [[files]]
@@ -299,12 +309,12 @@ metafile = true
 
 [[files]]
 file = "mods/more-rpg-library.pw.toml"
-hash = "fd56e3f353fbb657c3642c1b39601f2cb6a982da77e6ce92605b05046fb56844"
+hash = "37b373e862a3646a54d68192dfc5a3893f9f2c55e001c359dea84d810532c4c5"
 metafile = true
 
 [[files]]
 file = "mods/neosync.pw.toml"
-hash = "dcecf44f2eb69f96644e26245185e0a45f90fc43f5120017dd3ec8438598ec17"
+hash = "591345545a4b1ce7a74325d842d703c8de55cf983263cb95fdb08fbfb2be3463"
 metafile = true
 
 [[files]]
@@ -404,7 +414,7 @@ metafile = true
 
 [[files]]
 file = "mods/shatterbyte-lib.pw.toml"
-hash = "4faf76c8ebe0d8a863576ea66f0efcd8a571f0cf6edc0faa763f6ad2f077dd3f"
+hash = "3a181c58191972f82c8d5b4f364d206da330acccc0fc4d3a4706d791e3cff7b1"
 metafile = true
 
 [[files]]
@@ -419,7 +429,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
+hash = "e6821991cf8e447f25b405812ab12ae78a6ff1223d3af2cca90826f1b6a8bdaa"
 metafile = true
 
 [[files]]
@@ -464,7 +474,7 @@ metafile = true
 
 [[files]]
 file = "mods/the-roads-more-travelled.pw.toml"
-hash = "2cd56626d6ec1c6b366a273043a05fbf7c8cc9d3577513e29ab804bd70ff7cd8"
+hash = "f65b4e90302b592586700eb2b2aa23026f1a785b22f1835b1457593f2d020a4f"
 metafile = true
 
 [[files]]
@@ -479,7 +489,7 @@ metafile = true
 
 [[files]]
 file = "mods/witcher-rpg-class.pw.toml"
-hash = "c5f2e65fbb74aac7c7b20471a26094183106f041e09b343854c7114eefafe8fa"
+hash = "7e01687264975a24343f5f74f54953db83a4006295b821bbd68ad31d4ad774f9"
 metafile = true
 
 [[files]]
