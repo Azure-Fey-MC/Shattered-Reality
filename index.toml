@@ -13,6 +13,22 @@ file = "README.md"
 hash = "9d4bb5cbb5756e84e1c99b7abd24f7325cee44f0f94197ae1fa7ffa298bdb326"
 
 [[files]]
+file = "config/createcybernetics-common.toml"
+hash = "638b643a222cb1331a2357c30c141ff1c7953d34e46a897e6159c25e2e5587a0"
+
+[[files]]
+file = "config/cyberneticsvanity-server.toml"
+hash = "24fcb90f97e3ffc5aac23753107d508cf8789ff133ef1cfebfa004fac4043bf5"
+
+[[files]]
+file = "config/fabrictailor.json"
+hash = "6ebe34017077350c3be20f823f233bfdcec791b7455c6fcb102611b3c039f309"
+
+[[files]]
+file = "config/neosync-common.toml"
+hash = "a54c744725b9579d7ec8365d3ca941cc034a40be179c11e94ef620dd185cc1d5"
+
+[[files]]
 file = "mods/accessories-compat-layer.pw.toml"
 hash = "b77da93300cfb9a239aa33ad731f9672ae3c74d3218aa149df89449962cb8594"
 metafile = true
