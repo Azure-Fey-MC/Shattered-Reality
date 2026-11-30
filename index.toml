@@ -198,6 +198,11 @@ hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
 metafile = true
 
 [[files]]
+file = "mods/fabrictailor.pw.toml"
+hash = "1c29e9aa12233166665d5ad50c603e5f41159217db5b6efd6dd614eb9e80dde8"
+metafile = true
+
+[[files]]
 file = "mods/fantasy_armor.pw.toml"
 hash = "da74d85c947e483070c162df79ef618d577c8985af8f25dd25d222d5c8974fc3"
 metafile = true
