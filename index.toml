@@ -209,7 +209,7 @@ metafile = true
 
 [[files]]
 file = "mods/feywild-util.pw.toml"
-hash = "75ac68ff07b590c62d37c53eabc3d3709ca5a57d6e723ac4b3af5fabc5dd3beb"
+hash = "0ab397312bef8ef52307df7e044a80e0226afd142d5705e5c34cf36671397264"
 metafile = true
 
 [[files]]

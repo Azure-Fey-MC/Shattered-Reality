@@ -1,13 +1,13 @@
 name = "Feywild Util"
-filename = "Feywild-Util-0.2.0.jar"
+filename = "Feywild-Util-0.2.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/VMHTRSZ4/versions/asnH3MLx/Feywild-Util-0.2.0.jar"
+url = "https://cdn.modrinth.com/data/VMHTRSZ4/versions/4Qn4z4it/Feywild-Util-0.2.1.jar"
 hash-format = "sha512"
-hash = "3395f49463eada406104dbf42cf213bb9411b9ebd432e46f25da0eaf67922fb91373867e14975df46961255d9164d2eafc1eb872bf9c9fc976e0fc2d03dd6d83"
+hash = "b8b621a58bc668d85a5cf2a2fc2479b8aaf2d10c3dcdc4f1ac6747c74948e65b83f21a1b852cd34029e4f65efbf8adfe3224ba2e0b8ba8a67e9ddf39f4f19836"
 
 [update]
 [update.modrinth]
 mod-id = "VMHTRSZ4"
-version = "asnH3MLx"
+version = "4Qn4z4it"
