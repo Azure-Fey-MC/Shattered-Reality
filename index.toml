@@ -150,7 +150,7 @@ metafile = true
 
 [[files]]
 file = "mods/corpse-x-curios-api-compat.pw.toml"
-hash = "d983ad2dbac81cd4044e532cdb344397bb67bf021d315d8eec68b59f46eb4ec3"
+hash = "1037ac6a92d34495262aaae74054f8530cd953beaef6b36738ff19b3cca08c38"
 metafile = true
 
 [[files]]
