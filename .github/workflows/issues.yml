@@ -12,5 +12,5 @@ jobs:
       uses: pozil/auto-assign-issue@v1
       with:
           repo-token: ${{ secrets.GITHUB_TOKEN }}
-          assignees: Teal-Wolf-25-Alt
+          assignees: Teal-Wolf-25-v2
           numOfAssignee: 1
